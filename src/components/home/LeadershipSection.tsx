@@ -36,7 +36,7 @@ export function LeadershipSection({ leaders }: LeadershipSectionProps) {
                 <th scope="col">{t.leadershipTable.designationCol}</th>
               </tr>
             </thead>
-            <tbody className="[&>tr:not(:last-child)>td]:bg-[image:repeating-linear-gradient(to_right,color-mix(in_srgb,var(--ink)_24%,transparent)_0_2px,transparent_2px_7px)] [&>tr:not(:last-child)>td]:bg-bottom [&>tr:not(:last-child)>td]:bg-no-repeat [&>tr:not(:last-child)>td]:bg-[length:100%_1px]">
+            <tbody className="divide-y divide-line/45">
               {sorted.map((leader) => {
                 const localized = t.leaders[leader.id as keyof typeof t.leaders]
                 const name = localized?.name ?? leader.name
